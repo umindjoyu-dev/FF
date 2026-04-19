@@ -1,0 +1,237 @@
+/* 1. استيراد الخطوط العربية المتوافقة مع التصميم التقني */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Tajawal:wght@400;500;700&display=swap');
+
+:root {
+    --bg-main: #050507;
+    --bg-surface: #0f1217;
+    --bg-surface-soft: #14171f;
+    --bg-surface-light: #1f2430;
+    --primary: #d4a853;
+    --secondary: #00e3fd;
+    --text-main: #f4f4f5;
+    --text-muted: #9ca3af;
+    --border-color: rgba(212, 168, 83, 0.18);
+    --glow-strength: rgba(212, 168, 83, 0.25);
+    --surface-glow: rgba(212, 168, 83, 0.06);
+    color-scheme: dark;
+}
+
+/* 3. الإعدادات الأساسية */
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.text-text-muted {
+    color: var(--text-muted);
+}
+
+.text-on_surface {
+    color: var(--text-main);
+}
+
+.bg-surface {
+    background-color: var(--bg-surface);
+}
+
+.bg-surface-container-low {
+    background-color: rgba(15, 18, 23, 0.86);
+}
+
+.bg-surface-container-high {
+    background-color: rgba(20, 23, 31, 0.92);
+}
+
+.bg-surface-container-highest {
+    background-color: rgba(27, 31, 41, 0.95);
+}
+
+.border-outline {
+    border-color: var(--border-color);
+}
+
+.border-outline-variant {
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+.text-secondary {
+    color: var(--secondary);
+}
+
+.bg-primary {
+    background-color: var(--primary);
+}
+
+.bg-primary-container {
+    background-color: rgba(212, 168, 83, 0.12);
+}
+
+/* 4. الخطوط (Typography) */
+.font-headline {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+/* 5. المؤثرات البصرية (Visual Effects) */
+.ghost-border {
+    border: 1px solid var(--border-color);
+    backdrop-filter: blur(6px);
+}
+
+.glass-card {
+    background: rgba(10, 12, 18, 0.78);
+    border: 1px solid rgba(212, 168, 83, 0.12);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: 24px;
+}
+
+.vip-glow {
+    box-shadow:
+      0 0 20px rgba(212, 168, 83, 0.25),
+      0 0 40px rgba(212, 168, 83, 0.18),
+      0 0 80px rgba(212, 168, 83, 0.1);
+}
+
+.text-gradient-gold {
+    background: linear-gradient(135deg, #d4a853 0%, #f4d794 50%, #d4a853 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.gradient-gold {
+    background: linear-gradient(135deg, #d4a853 0%, #f4d794 50%, #d4a853 100%);
+}
+
+.border-glow {
+    animation: border-glow 3s ease-in-out infinite;
+}
+
+@keyframes border-glow {
+    0%, 100% {
+        border-color: rgba(212, 168, 83, 0.16);
+    }
+    50% {
+        border-color: rgba(212, 168, 83, 0.42);
+    }
+}
+
+.hero-hero {
+    position: relative;
+    background: url('../assets/hero-bg.jpg') center/cover no-repeat;
+    min-height: 78vh;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(7, 8, 15, 0.80);
+    backdrop-filter: blur(8px);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-card {
+    background: rgba(12, 14, 22, 0.86);
+    border: 1px solid rgba(212, 168, 83, 0.08);
+    border-radius: 28px;
+    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.24);
+}
+
+.btn-gold {
+    background: var(--primary);
+    color: var(--bg-main);
+    border-radius: 9999px;
+    box-shadow: 0 20px 40px rgba(212, 168, 83, 0.18);
+}
+
+.btn-outline {
+    border: 1px solid rgba(212, 168, 83, 0.18);
+    color: var(--text-main);
+}
+
+.btn-gold:hover,
+.btn-outline:hover {
+    transform: translateY(-2px);
+}
+
+.shadow-gold {
+    box-shadow: 0 0 40px rgba(212, 168, 83, 0.18);
+}
+
+.card-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 60px rgba(212, 168, 83, 0.15);
+}
+
+.img-zoom {
+    overflow: hidden;
+    border-radius: 24px;
+}
+
+.img-zoom img {
+    transition: transform 0.5s ease;
+}
+
+.img-zoom:hover img {
+    transform: scale(1.05);
+}
+
+/* 6. تحسينات التمرير (Scrollbar) */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-main);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(212, 168, 83, 0.45);
+    border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #f4d794;
+}
+
+/* 7. فئات إضافية لتحسين تجربة المستخدم (Utility Classes) */
+.glass-panel {
+    background: rgba(22, 22, 24, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+}
+
+.btn-animate {
+    transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.btn-animate:active {
+    transform: scale(0.96);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 2px solid rgba(212, 168, 83, 0.6);
+    outline-offset: 3px;
+}
+
+::selection {
+    background: rgba(212, 168, 83, 0.3);
+    color: #fff;
+}
